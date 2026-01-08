@@ -145,9 +145,3 @@ This project serves as a strong foundation for understanding pattern-based progr
 
 ---
 
-## Author
-
-**Student Name:** _(Add your name)_  
-**Course:** _(Add course name)_  
-**Institution:** _(Add college/university name)_  
-**Academic Year:** _(Add year)_  
